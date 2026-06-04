@@ -44,7 +44,9 @@ def cargar_modelo(model_name="random_forest"):
 @app.get("/")
 def inicio():
     return {
-        "mensaje": "API de predicción de churn activa"
+        "mensaje": "API de predicción de churn activa",
+        "estado": "ok",
+        "autor": "Ivan Mamani Condori"
     }
 
 @app.get("/health")
